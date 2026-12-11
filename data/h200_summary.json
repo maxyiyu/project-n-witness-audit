@@ -1,0 +1,44 @@
+{
+  "hardware": "NVIDIA H200",
+  "base_model": "Qwen3-1.7B",
+  "base_dtype": "BF16",
+  "adapter_dtype": "F32",
+  "optimizer_updates": 32,
+  "trainable_tensors": 112,
+  "changed_tensors": 112,
+  "parameter_elements": 2490368,
+  "changed_elements": 2490252,
+  "reload": {
+    "fresh_CUDA_process": true,
+    "recorded_log_probability_pairs_matched": 32,
+    "scalars_matched": 64,
+    "match": "exact in saved recomputation record",
+    "scope": "recorded label pairs only; not full-model equality"
+  },
+  "development": {
+    "total": 32,
+    "valid": 16,
+    "invalid": 16,
+    "before": {
+      "correct": 17,
+      "false_rejections": 5,
+      "false_acceptances": 10,
+      "mean_loss": 2.173363726333264,
+      "valid_mean_loss": 1.1760908917967754,
+      "invalid_mean_loss": 3.1706365608697524,
+      "predicted_valid": 21
+    },
+    "after": {
+      "correct": 18,
+      "false_rejections": 10,
+      "false_acceptances": 4,
+      "mean_loss": 1.1218445790873375,
+      "valid_mean_loss": 1.7802747376263142,
+      "invalid_mean_loss": 0.4634144205483608,
+      "predicted_valid": 10
+    },
+    "corrected": 6,
+    "new_errors": 5
+  },
+  "evidence_level": "Recorded endpoints and development aggregates. The public checker verifies arithmetic. Weights and per-probe records are private."
+}

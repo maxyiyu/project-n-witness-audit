@@ -1,0 +1,516 @@
+{
+  "schema_version": 1,
+  "target": "reference",
+  "faulty": "faulty",
+  "diagnostic": "proxy",
+  "family": [
+    "proxy",
+    "relay_reading",
+    "review_reading",
+    "express_reading"
+  ],
+  "artifacts": [
+    "implementation_one",
+    "implementation_two"
+  ],
+  "agreement_domain": [
+    "ineligible-unsigned-direct-unreviewed",
+    "ineligible-unsigned-direct-reviewed",
+    "ineligible-unsigned-express-unreviewed",
+    "ineligible-unsigned-express-reviewed",
+    "ineligible-unsigned-relay-unreviewed",
+    "ineligible-unsigned-relay-reviewed",
+    "ineligible-signed-direct-unreviewed",
+    "ineligible-signed-direct-reviewed",
+    "ineligible-signed-express-unreviewed",
+    "ineligible-signed-express-reviewed",
+    "ineligible-signed-relay-unreviewed",
+    "ineligible-signed-relay-reviewed",
+    "eligible-unsigned-direct-reviewed",
+    "eligible-signed-direct-unreviewed",
+    "eligible-signed-direct-reviewed",
+    "eligible-signed-express-unreviewed",
+    "eligible-signed-express-reviewed",
+    "eligible-signed-relay-unreviewed",
+    "eligible-signed-relay-reviewed"
+  ],
+  "diagnostic_domain": [
+    "eligible-unsigned-direct-unreviewed",
+    "eligible-unsigned-express-unreviewed",
+    "eligible-unsigned-express-reviewed",
+    "eligible-unsigned-relay-unreviewed",
+    "eligible-unsigned-relay-reviewed"
+  ],
+  "cases": [
+    {
+      "id": "ineligible-unsigned-direct-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "direct",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-unsigned-direct-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "direct",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-unsigned-express-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "express",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-unsigned-express-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "express",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-unsigned-relay-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "relay",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-unsigned-relay-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": false,
+        "channel": "relay",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-direct-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "direct",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-direct-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "direct",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-express-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "express",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-express-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "express",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-relay-unreviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "relay",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "ineligible-signed-relay-reviewed",
+      "features": {
+        "eligible": false,
+        "signed": true,
+        "channel": "relay",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "reject",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "eligible-unsigned-direct-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "direct",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "eligible-unsigned-direct-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "direct",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "reject",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "eligible-unsigned-express-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "express",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "reject",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "eligible-unsigned-express-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "express",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "reject",
+        "review_reading": "reject",
+        "express_reading": "accept",
+        "implementation_one": "reject",
+        "implementation_two": "reject"
+      }
+    },
+    {
+      "id": "eligible-unsigned-relay-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "relay",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-unsigned-relay-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": false,
+        "channel": "relay",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "reject",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "reject",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-direct-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "direct",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-direct-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "direct",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-express-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "express",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-express-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "express",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-relay-unreviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "relay",
+        "reviewed": false
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    },
+    {
+      "id": "eligible-signed-relay-reviewed",
+      "features": {
+        "eligible": true,
+        "signed": true,
+        "channel": "relay",
+        "reviewed": true
+      },
+      "verdicts": {
+        "reference": "accept",
+        "faulty": "accept",
+        "proxy": "accept",
+        "relay_reading": "accept",
+        "review_reading": "accept",
+        "express_reading": "accept",
+        "implementation_one": "accept",
+        "implementation_two": "accept"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "witness": "eligible-unsigned-relay-unreviewed",
+      "counterpart": "eligible-unsigned-direct-unreviewed",
+      "preserve": [
+        "eligible",
+        "signed",
+        "reviewed"
+      ],
+      "vary": [
+        "channel"
+      ]
+    }
+  ]
+}

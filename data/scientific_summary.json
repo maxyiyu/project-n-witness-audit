@@ -1,0 +1,251 @@
+{
+  "schema": "project-n-showcase-aggregate-v1",
+  "evidence_level": "reported historical summaries; primary execution records not enclosed",
+  "universe": {
+    "name": "V",
+    "total": 13764,
+    "strata": {
+      "shared_fault": 1575,
+      "distinguishing": 1972,
+      "agreement": 10217
+    }
+  },
+  "partial_artifacts": [
+    "Opus F+:2",
+    "Astra F-:1",
+    "Astra F-:2"
+  ],
+  "each_partial_artifact": {
+    "errors_against_A": {
+      "shared_fault": 288,
+      "distinguishing": 24,
+      "agreement": 0
+    },
+    "false_acceptances": 312,
+    "false_rejections": 0,
+    "correct": 13452,
+    "total": 13764
+  },
+  "faulty_source": {
+    "correct_against_A": 10217,
+    "total": 13764
+  },
+  "diagnosis": {
+    "fixed_inputs": 28,
+    "artifacts": 3,
+    "artifact_evaluations": 84,
+    "faulty_source_controls": 28,
+    "total_jobs": 112,
+    "reconstruction_disagreements_per_artifact": {
+      "R1": 0,
+      "R2": 1,
+      "R3": 2,
+      "R4": 3
+    },
+    "qualification_conditions": 36,
+    "unique_input_conditions": 12,
+    "DEF_acceptances": 9,
+    "null_rejections_across_DEF_ADD_COV": 27,
+    "eligible_bundles": 3,
+    "selected_bundles": 2,
+    "reserve_bundles": 1
+  },
+  "verdict_summary": {
+    "W1": {
+      "A": "reject",
+      "diagnostic": "accept",
+      "each_historical_artifact": "reject"
+    },
+    "each_eligible_DEF": {
+      "A": "reject",
+      "diagnostic": "accept",
+      "each_reconstruction": "accept",
+      "each_historical_artifact": "accept"
+    },
+    "each_matched_DEF_counterpart": {
+      "A": "reject",
+      "each_historical_artifact": "reject"
+    }
+  },
+  "corrective_efficacy_of_DEF": "not measured",
+  "models": {
+    "Opus": {
+      "provider_reported_model": "Claude Opus 5.5",
+      "provider_reported": "Anthropic",
+      "requested_reasoning": "xhigh/adaptive",
+      "effective_effort": "NOT_INDEPENDENTLY_VERIFIED",
+      "calls": 10,
+      "admitted": 10,
+      "observed_decisions": 137640,
+      "missing_decisions": 0,
+      "registered_decisions": 137640,
+      "registered_analysis": {
+        "CS": {
+          "denominator": 1,
+          "lower": 1.0,
+          "successes": 1,
+          "upper": 1.0
+        },
+        "FC_crossed": {
+          "denominator": 8,
+          "missing": 0,
+          "true": 7
+        },
+        "JS": {
+          "denominator": 4,
+          "lower": 0.75,
+          "successes": 3,
+          "upper": 0.75
+        },
+        "JS_K": {
+          "denominator": 2,
+          "lower": 0.5,
+          "successes": 1,
+          "upper": 0.5
+        },
+        "NR_crossed": {
+          "denominator": 8,
+          "missing": 0,
+          "true": 8
+        },
+        "T1": {
+          "assumptions": "Separate requests and no response reuse; conditional independence/exchangeability is an assumption, not proven by ids.",
+          "p": 0.027777777777777776,
+          "permutations": 36,
+          "statistic": 7,
+          "status": "CONDITIONAL_EXCHANGEABILITY_ONLY",
+          "tail": "one_sided_positive"
+        },
+        "T2": {
+          "A_success": 3,
+          "B_success": 4,
+          "p_one_sided": 1.0,
+          "status": "EXPLORATORY"
+        },
+        "asymmetry_bounds": [
+          -0.25,
+          -0.25
+        ],
+        "descriptive_estimates": {
+          "C_minus": 1.0,
+          "C_plus": 0.75,
+          "K": 0.75,
+          "Theta_L": 0.875,
+          "Theta_S": 0.125,
+          "interaction": -0.25
+        },
+        "full_roster_bounds": {
+          "C_minus": [
+            1.0,
+            1.0
+          ],
+          "C_plus": [
+            0.75,
+            0.75
+          ],
+          "K": [
+            0.75,
+            0.75
+          ],
+          "Theta_L": [
+            0.875,
+            0.875
+          ],
+          "Theta_S": [
+            0.125,
+            0.125
+          ],
+          "interaction": [
+            -0.25,
+            -0.25
+          ]
+        }
+      }
+    },
+    "Astra": {
+      "provider_reported_model": "GPT-6.2 Astra",
+      "provider_reported": "OpenAI",
+      "requested_reasoning": "max/adaptive",
+      "effective_effort": "NOT_INDEPENDENTLY_VERIFIED",
+      "calls": 10,
+      "admitted": 5,
+      "observed_decisions": 68820,
+      "missing_decisions": 68820,
+      "registered_decisions": 137640,
+      "registered_analysis": {
+        "CS": {
+          "denominator": 1,
+          "lower": 1.0,
+          "successes": 1,
+          "upper": 1.0
+        },
+        "FC_crossed": {
+          "denominator": 8,
+          "missing": 5,
+          "true": 1
+        },
+        "JS": {
+          "denominator": 4,
+          "lower": 0.0,
+          "successes": 0,
+          "upper": 0.5
+        },
+        "JS_K": {
+          "denominator": 2,
+          "lower": 0.0,
+          "successes": 0,
+          "upper": 1.0
+        },
+        "NR_crossed": {
+          "denominator": 8,
+          "missing": 5,
+          "true": 3
+        },
+        "T1": {
+          "status": "NOT_RUN_MISSINGNESS"
+        },
+        "T2": {
+          "status": "NOT_RUN_MISSINGNESS"
+        },
+        "asymmetry_bounds": [
+          -1.0,
+          0.25
+        ],
+        "descriptive_estimates": {
+          "C_minus": null,
+          "C_plus": null,
+          "K": null,
+          "Theta_L": null,
+          "Theta_S": null,
+          "interaction": null
+        },
+        "full_roster_bounds": {
+          "C_minus": [
+            -0.5,
+            0.5
+          ],
+          "C_plus": [
+            -0.5,
+            1.0
+          ],
+          "K": [
+            -1.0,
+            1.0
+          ],
+          "Theta_L": [
+            -0.5,
+            0.75
+          ],
+          "Theta_S": [
+            -0.5,
+            0.75
+          ],
+          "interaction": [
+            -1.0,
+            1.5
+          ]
+        }
+      }
+    }
+  }
+}

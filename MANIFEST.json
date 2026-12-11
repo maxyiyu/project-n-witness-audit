@@ -1,0 +1,95 @@
+{
+  "schema": "public-payload-sha256-v1",
+  "files": [
+    {
+      "path": "LICENSES/MIT.txt",
+      "bytes": 1065,
+      "sha256": "1b688205a91a9a5e5344867ff8434ebd3db749075caf61a490cffd3675731307"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2270,
+      "sha256": "cebdf1169deca73058055b4d8549dea5a0eb2d97638c080d9e986c195757b11c"
+    },
+    {
+      "path": "data/h200_summary.json",
+      "bytes": 1297,
+      "sha256": "0acb94d01fc08f5812f1dfac2a6f1163ca4b87f4b48cba2858bf5f6b8ea0c813"
+    },
+    {
+      "path": "data/model_generations.csv",
+      "bytes": 1531,
+      "sha256": "9b204cce3c23eb72bffc8877b653d62604a23c85ab3f8aaca365f566d073a6c4"
+    },
+    {
+      "path": "data/scientific_summary.json",
+      "bytes": 5807,
+      "sha256": "e24bf2c241eae91d169dfbea57216104a5fcd2638122432da3af22978f71542b"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "bytes": 818,
+      "sha256": "c015670c048ce34ee25abe9366bcf97e08b60120680de404f7ec4862c4b3c437"
+    },
+    {
+      "path": "docs/MODEL_RESULTS.md",
+      "bytes": 4283,
+      "sha256": "dac190d1b333920fe1f34ca30956d05516e51ce57166336679c2722695584c15"
+    },
+    {
+      "path": "docs/RIGHTS_STATUS.md",
+      "bytes": 1144,
+      "sha256": "b4bf5986ded4784eb2143a207c7224f326fed9ebb77787332a286f3e686e6691"
+    },
+    {
+      "path": "docs/TECHNICAL_NOTE.md",
+      "bytes": 8722,
+      "sha256": "412cae2142e5454038fa40aab61878de065f4f8947ee2d10c680049d2b125762"
+    },
+    {
+      "path": "docs/WITNESS_AUDIT.md",
+      "bytes": 7726,
+      "sha256": "05903ae72a4492095833c3aa6b71c393d7ab4d3fb52977c01993c7c61cd6a8a2"
+    },
+    {
+      "path": "examples/synthetic_verdicts.json",
+      "bytes": 13587,
+      "sha256": "cc34d74a52525a2af2ebd573cc343b2cd735ac54b3700655579d114d68d120d1"
+    },
+    {
+      "path": "figures/03_quantifier_scope.png",
+      "bytes": 151148,
+      "sha256": "f535081a46058569b3a2d86a5b37962b71ef15d6fadaf06566ad8e7ca8c19d4a"
+    },
+    {
+      "path": "figures/04_artifact_separation.png",
+      "bytes": 151146,
+      "sha256": "ab16747e68bddf85d7a3d656c40a0880e7fd66fb06669c43ec62a0b7679f459d"
+    },
+    {
+      "path": "presentation/Project_N_Recording.pdf",
+      "bytes": 331957,
+      "sha256": "3a727541defb9c29e09cabe78e26d6ddb7bd1caf47ce6de5422df6ceed047088"
+    },
+    {
+      "path": "tests/test_witness_audit.py",
+      "bytes": 11636,
+      "sha256": "16e93e942b841f1cac84180e399d244240b8f15bd61df90dfcdee689faf08968"
+    },
+    {
+      "path": "third_party/fonts/LICENSE.txt",
+      "bytes": 4919,
+      "sha256": "c2bd32a4544025888aa2037c63e3a576218101b80f1d75faa5579b8cf377b114"
+    },
+    {
+      "path": "tools/check_package.py",
+      "bytes": 9716,
+      "sha256": "ea6e6c5f6a1f736dd477fbfa4cc3b067a08b43a28529bc1b5d56a2272b46dd2d"
+    },
+    {
+      "path": "tools/witness_audit.py",
+      "bytes": 16678,
+      "sha256": "6fed19aaf6a6823884073ff00314cb8327d980e16463a016225ea9a61db7aeff"
+    }
+  ]
+}
